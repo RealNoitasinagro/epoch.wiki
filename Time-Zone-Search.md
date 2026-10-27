@@ -28,8 +28,8 @@ English and German names always work, whichever language the app is set to. Titl
 
 Cities Epoch knows: the city names IANA uses in zone IDs (Berlin, Chicago, ...), capital cities, and a selection of very large cities (e. g. Mumbai, Delhi, Shanghai, Rio de Janeiro, New York City, Saint Petersburg). Other places (Munich, Hamburg) are not searchable by name: search the country or the capital instead and give the value your own label.
 
-> [!TIP]
-> Some names exist only in the search for places that have no ISO country code: `Kosovo`, `Pristina`, `Transnistria`, `Somaliland`, `Abkhazia`, `South Ossetia`, `Northern Cyprus`, `Anywhere on Earth` (or `AOE`).
+> [!NOTE]
+> Epoch also knows some names that are not on the ISO 3166 country list: de-facto states and disputed territories such as `Kosovo`, `Transnistria`, `Somaliland`, `Abkhazia`, `South Ossetia` and `Northern Cyprus`, plus the informal `Anywhere on Earth` (`AOE`). Each leads to the zone whose clock is used there. Listing a name says nothing about its political status.
 
 
 ## How matching works
