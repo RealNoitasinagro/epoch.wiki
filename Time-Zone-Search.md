@@ -15,14 +15,14 @@ The title shows the number of matches, e. g. `Select timezone (3)`. An empty sea
 
 ## What you can search for
 
-| Search by           | Examples                                                        | Finds                                                                         |
-|---------------------|-----------------------------------------------------------------|-------------------------------------------------------------------------------|
-| City                | `Berlin`, `São Paulo`, `Wien`                                   | the zone of that city, also if it shares the zone of another city (see below) |
-| Country             | `Germany`, `Deutschland`, `UK`                                  | every zone used in that country                                               |
-| Zone name (IANA ID) | `Europe/Berlin`, `york`, `america/arg`                          | zone IDs, anywhere in the ID                                                  |
-| Time zone name      | `Central European Time`, `Mitteleuropäische Zeit`, `Korea Time` | the zones that use that name                                                  |
-| Abbreviation        | `CET`, `MEZ`, `BRST`                                            | zones using it now or in the past                                             |
-| UTC offset          | `+5:30`, `UTC-3`, `+5.5`                                        | zones with that offset                                                        |
+| Search by           | Examples                                                                              | Finds                                                                                 |
+|---------------------|---------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
+| City                | `Berlin`, `São Paulo`, `Wien`                                                         | the zone of that city, also if it shares the zone of another city (see below)         |
+| Country             | `Germany`, `Deutschland`, `UK`                                                        | every zone used in that country                                                       |
+| Zone name (IANA ID) | `Europe/Berlin`, `york`, `america/arg`, `Europe/Amsterdam`, `US/Eastern`, `Etc/GMT-5` | zone IDs, anywhere in the ID; old and alternative IDs find the zone they now point to |
+| Time zone name      | `Central European Time`, `Mitteleuropäische Zeit`, `Korea Time`                       | the zones that use that name                                                          |
+| Abbreviation        | `CET`, `MEZ`, `BRST`                                                                  | zones using it now or in the past                                                     |
+| UTC offset          | `+5:30`, `UTC-3`, `+5.5`                                                              | zones with that offset                                                                |
 
 English and German names always work, whichever language the app is set to. Titles and country names in the results follow the app language.
 
@@ -118,16 +118,16 @@ Within a group, results are sorted alphabetically by city (in the app language).
 
 IANA keeps one zone for all places whose clocks have agreed since 1970. Epoch lists such a zone once, under its main city. The row tells you why it matches.
 
-| You type                          | You get                   | Why                                                                              |
-|-----------------------------------|---------------------------|----------------------------------------------------------------------------------|
-| `Amsterdam`, `Luxembourg`         | Brussels (Belgium)        | one clock history since 1970                                                     |
-| `Oslo`, `Stockholm`, `Copenhagen` | Berlin (Germany)          | same                                                                             |
-| `Zagreb`, `Sarajevo`, `Ljubljana` | Belgrade (Serbia)         | same                                                                             |
-| `Monaco`                          | Paris (France)            | same                                                                             |
-| `Kuala Lumpur`                    | Singapore (Singapore)     | same                                                                             |
-| `Nassau`                          | Toronto (Canada)          | same                                                                             |
-| `Reykjavik`, `Accra`, `Dakar`     | Abidjan (Côte d’Ivoire)   | same: Iceland and large parts of West Africa share UTC+00:00 without summer time |
-| `Aruba`, `Antigua`                | Puerto Rico (Puerto Rico) | the whole Caribbean group                                                        |
+| You type                                      | You get                   | Why                                                                              |
+|-----------------------------------------------|---------------------------|----------------------------------------------------------------------------------|
+| `Amsterdam`, `Europe/Amsterdam`, `Luxembourg` | Brussels (Belgium)        | one clock history since 1970                                                     |
+| `Oslo`, `Stockholm`, `Copenhagen`             | Berlin (Germany)          | same                                                                             |
+| `Zagreb`, `Sarajevo`, `Ljubljana`             | Belgrade (Serbia)         | same                                                                             |
+| `Monaco`                                      | Paris (France)            | same                                                                             |
+| `Kuala Lumpur`                                | Singapore (Singapore)     | same                                                                             |
+| `Nassau`                                      | Toronto (Canada)          | same                                                                             |
+| `Reykjavik`, `Accra`, `Dakar`                 | Abidjan (Côte d’Ivoire)   | same: Iceland and large parts of West Africa share UTC+00:00 without summer time |
+| `Aruba`, `Antigua`                            | Puerto Rico (Puerto Rico) | the whole Caribbean group                                                        |
 
 The clocks are identical, so the displayed time is correct. If you add a value for Amsterdam, it is labelled with the zone's city (Brussels). Rename it with the pencil icon in edit mode.
 
@@ -146,7 +146,7 @@ The clocks are identical, so the displayed time is correct. If you add a value f
 ### Zones without a place
 
 - `Etc/UTC` is the same as the *UTC* choice.
-- `Etc/GMT+5`: IANA's sign convention is inverted, `Etc/GMT+5` is **five hours behind UTC** (UTC−05:00). The row shows the real offset. Type `etc/gmt` to list them all.
+- `GMT+5` and `GMT-5` find the IANA zones `Etc/GMT+5` and `Etc/GMT-5`, whose sign is inverted: `Etc/GMT+5` is **five hours behind UTC** (UTC−05:00). The row shows the real offset. For UTC+05:00 use `UTC+5` or `+5`. Type `etc/gmt` to list all of them.
 - `CST6CDT`, `EST5EDT`, `MST7MDT`, `PST8PDT` are named after their rules, not a place.
 - `Factory` is IANA's placeholder zone for "no zone configured" (offset 0).
 
