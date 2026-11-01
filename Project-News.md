@@ -11,13 +11,13 @@ Several possible workarounds:
 <summary>Click to expand to see screenshots</summary>
 
 <p>
-<img src="https://raw.githubusercontent.com/wiki/RealNoitasinagro/epoch//images/2026-11-01_09-34-30.png" width="350" alt="2026e still has the wrong transition">
-<img src="https://raw.githubusercontent.com/wiki/RealNoitasinagro/epoch//images/2026-11-01_09-50-09.png" width="350" alt="Set to Always summer time">
-<img src="https://raw.githubusercontent.com/wiki/RealNoitasinagro/epoch//images/2026-11-01_09-54-54.png" width="350" alt="2026e">
+<a href="https://raw.githubusercontent.com/wiki/RealNoitasinagro/epoch/images/2026-11-01_09-34-30.png"><img src="https://raw.githubusercontent.com/wiki/RealNoitasinagro/epoch/images/2026-11-01_09-34-30.png" width="350" alt="2026e still has the wrong transition"></a>
+<a href="https://raw.githubusercontent.com/wiki/RealNoitasinagro/epoch/images/2026-11-01_09-50-09.png"><img src="https://raw.githubusercontent.com/wiki/RealNoitasinagro/epoch/images/2026-11-01_09-50-09.png" width="350" alt="Set to Always summer time"></a>
+<a href="https://raw.githubusercontent.com/wiki/RealNoitasinagro/epoch/images/2026-11-01_09-54-54.png"><img src="https://raw.githubusercontent.com/wiki/RealNoitasinagro/epoch/images/2026-11-01_09-54-54.png" width="350" alt="2026e"></a>
 </p>
 <p>
-<img src="https://raw.githubusercontent.com/wiki/RealNoitasinagro/epoch//images/2026-11-01_09-58-05.png" width="350" alt="2026f">
-<img src="https://raw.githubusercontent.com/wiki/RealNoitasinagro/epoch//images/2026-11-01_09-58-13.png" width="350" alt="next transition Nov 2027">
+<a href="https://raw.githubusercontent.com/wiki/RealNoitasinagro/epoch/images/2026-11-01_09-58-05.png"><img src="https://raw.githubusercontent.com/wiki/RealNoitasinagro/epoch/images/2026-11-01_09-58-05.png" width="350" alt="2026f"></a>
+<a href="https://raw.githubusercontent.com/wiki/RealNoitasinagro/epoch/images/2026-11-01_09-58-13.png"><img src="https://raw.githubusercontent.com/wiki/RealNoitasinagro/epoch/images/2026-11-01_09-58-13.png" width="350" alt="next transition Nov 2027"></a>
 </p>
 
 </details>
