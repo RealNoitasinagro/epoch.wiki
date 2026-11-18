@@ -1,7 +1,7 @@
 ### [2026-11-18] About time zone timeliness, time zone abbreviations, and how to (not) lock yourself out
 
 Epoch's latest version [1.7.0](https://github.com/RealNoitasinagro/epoch/releases/tag/v1.7.0) still
-has **IANA db `2026e`**, although `2ß26f` is already available. This should hopefully not cause a
+has **IANA db `2026e`**, although `2026f` is already available. This should hopefully not cause a
 lot of headaches (for Cuba, see note from Nov 1st). In general, I prefer to use the official
 [timezone](https://pub.dev/packages/timezone) package for Epoch of course, but if necessary, I
 would consider including an updated fork.
@@ -13,7 +13,7 @@ Consider "IST", for example: India Standard Time? Israel Standard Time? Irish St
 Irish Summer Time? (Interestingly, in Ireland Summer Time is actually Standard Time.)
 I don't have any plans for including explanations for them in the app. Instead, here are a
 couple of places if you want to look up what they stand for (in no particlar order, you might
-notice some inconsistencies between):
+notice some inconsistencies between them):
 - https://en.wikipedia.org/wiki/List_of_time_zone_abbreviations
 - https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 - https://timeapi.io/documentation/iana-timezones
