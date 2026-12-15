@@ -11,6 +11,9 @@ Epoch stores all settings in a single JSON file that you can export, edit by han
 2. Edit the file in a text editor
 3. Settings → *Import preferences*
 
-On Linux you can also start Epoch with a config file: `epoch config.json`.
+On Linux you can also start Epoch with a config file:
+```
+$ epoch config.json
+```
 
 Zone names in config files are IANA IDs. How to find them: [Time Zone Search](Time-Zone-Search).
